@@ -117,10 +117,11 @@ while score != -1:
     else:
         score = int(input("Enter your score: "))
         continue
-if counter<0:
+if counter==0:
     print("No numbers entered")
-print("Average: ",(total/counter))
-print("Passed: ",passed)
-print("Failed: ",failed)
+else:
+    print("Average: ",(total/counter))
+    print("Passed: ",passed)
+    print("Failed: ",failed)
 
 
