@@ -71,4 +71,56 @@ def filter_range(lst):
         if item >=10 and item<=50:
             final_lst.append(item)
     return final_lst
-print(filter_range([15,9,10,50,49,51]))
+# print(filter_range([15,9,10,50,49,51]))
+
+def conjuction(str1,str2):
+    finalstr=""
+    for i in range(len(str1)):
+        finalstr +=str1[i]
+        finalstr += str2[i]
+    print(finalstr)
+
+
+# conjuction("ABC","123")
+
+def factorial(n):
+    sum =1
+    for i in range(1,n+1):
+        sum *= i
+    return sum
+
+# print(factorial(5))
+
+def isArmstrong(n):
+    sum = 0
+    for char in str(n):
+        sum += factorial(int(char))
+    return sum == n
+# print(isArmstrong(145))
+
+total =0
+score = 0
+counter = 0
+passed = 0
+failed = 0
+
+score = int(input("Enter your score: "))
+while score != -1:
+    if score >0:
+        total+= score
+        counter+= 1
+        if score >=60:
+            passed+=1
+        else:
+            failed+=1
+        score = int(input("Enter your score: "))
+    else:
+        score = int(input("Enter your score: "))
+        continue
+if counter<0:
+    print("No numbers entered")
+print("Average: ",(total/counter))
+print("Passed: ",passed)
+print("Failed: ",failed)
+
+
