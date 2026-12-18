@@ -1,0 +1,1 @@
+['Ali', 'Burak', 'Can', 'Deniz', 'Elif', 'Mehmet', 'Zeynep']
